@@ -1,0 +1,164 @@
+---
+title: Issue N12 2026 year
+content:
+ - doi: 17.655-661
+   udk: '004.8'
+   edn: OACBXI
+   item_authors: Korneev V. V., Zhdanov A. G., Sabirzyanov D. M.
+   item_name: Experimental Study of the Possibility of Generating Programs based on Algorithms in Natural Language
+   item_authors_address: |
+     <b>V. V. Korneev</b>, D. Sc. (Eng.), Professor, Principal Researcher, korv@rdi-kvant.ru,
+     <b>A. G. Zhdanov</b>, Cand. (Phys.& Math.), Deputy Director, zhag@rdi-kvant.ru,
+     <b>D. M. Sabirzyanov</b>, Researcher, da.mir@rdi-kvant.ru,
+     Research and Development Institute "Kvant", Moscow, 125438, Russian Federation
+   item_corr_author: 'Victor V. Korneev, Principal Researcher, D. Sc (Eng.), Professor, Research and Development Institute "Kvant", Moscow, 125438, Russian Federation, E-mail: korv@rdi-kvant.ru'
+   item_rec_on: April 30, 2026
+   item_acc_on: June 04, 2026
+   item_annot: |
+     <p>The possibility of obtaining Python programs using large language models from the algorithm specification written in a natural language and not presented earlier during training, is considered. The results of the experiments raise the question of how much this representation of the algorithm should be "computerized" so that it can be created by a subject matter expert in natural language. It has been experimentally shown that even for "computerized" algorithms in natural language, the complexity of large language models that can generate Python programs must be above a certain threshold, and the guaranteed successful automatic generation of program code is currently limited to the class of tasks that were present in the training dataset.</p>
+   item_keywords: large language models, natural language algorithm representation, Python programs
+   item_pages: 655—661
+   item_citation: 'Korneev V. V., Zhdanov A. G., Sabirzyanov D. M. Experimental Study of the Possibility of Generating Programs based on Algorithms in Natural Language, Programmnaya Ingeneria, 2026, vol. 17, no. 12, pp. 655—661. DOI: 10.17587/prin.17.655-661. (in Russian).'
+   item_references: |
+     <li>Samonov A. V., Burova I. O. Methodology for the development of automated software code generation tools by fine-tuning large language models, Voprosy kiberbezopasnosty. 2024, no. 3 (61), pp. 68—75. DOI: 10.21681/2311-3456-2024-3-68-75 (in Russian).</li>
+     <li>Huang D., Qing Y., Shang W. et al. EffiBench: Benchmarking the Efficiency of Automatically Generated Code, Advances in Neural Information Processing Systems 37 / Eds A. Globerson, L. Mackey, D. Belgrave et al., Curran Associates, Inc., 2024, pp. 11506—11544. DOI: 10.52202/079017-0367.</li>
+     <li>von Neumann J. Theory of self-reproducing automata, Moscow, Mir, 1971, 383 p. (in Russian).</li>
+     <li>Korneev V. V. Parallel Programming, Programmnaya Ingeneria, 2022, vol. 13, no. 1, pp. 3—16. DOI: 10.17587/prin.13.3-16 (in Russian).</li>
+ - doi: 17.662-672
+   udk: '004.056.5'
+   edn: SKXXXE
+   item_authors: Yakupov D. O., Vepreva A. D., Gerasimova A. A.
+   item_name: Hybrid Dependency Analysis for Detecting Supply Chain Attacks in Multiplatform Applications
+   item_authors_address: |
+     <b>D. O. Yakupov</b>, Senior Lecturer, d.yakupov@psuti.ru,
+     <b>A. D. Vepreva</b>, Student, n.vepreva.dn@gmail.com,
+     <b>A. A. Gerasimova</b>, Student, gerasimovaAALoki@gmail.com,
+     Povolzhskiy State University of Telecommunications and Informatics, Samara, 443010, Russian Federation
+   item_corr_author: 'Denis O. Yakupov, Senior Lecturer, Povolzhskiy State University of Telecommunications and Informatics, Samara, 443010, Russian Federation, E-mail: n.vepreva.dn@gmail.com'
+   item_rec_on: April 07, 2026
+   item_acc_on: July 09, 2026
+   item_annot: |
+     <p>This article describes the limitations of signature-based vulnerability detection methods in multiplatform applications that use third-party libraries. A supply chain is defined as the process of integrating external dependencies (packages from npm, pub, and PyPi) and software dependencies as external packages from the specified repositories. A hybrid approach is proposed that combines static pattern detection with dynamic analysis of sensitive data flow labels. A formal dependency risk assessment model is developed. Experimental verification on the "AI City Assistant" app yielded an F1 score of 0.90, 45 % higher than that of Snyk, npm audit, and OWASP Dependency-Check. The proposed method is demonstrated to be integrable into a CI/Cd approach for protecting user data.</p>
+   item_keywords: supply chain attack, Flutter, React, taint analysis, multiplatform applications, dependency chain attack, JWT, code isolation, SCA
+   item_pages: 662—672
+   item_citation: 'Yakupov D. O., Vepreva A. D., Gerasimova A. A. Hybrid Dependency Analysis for Detecting Supply Chain Attacks in Multiplatform Applications, Programmnaya Ingeneria, 2026, vol. 17, no. 12, pp. 662—672. DOI: 10.17587/prin.17.662-672 (in Russian).'
+   item_references: |
+     <li>Fedynyshyn T. O., Partyka O. O. Analysis of Security Risks in Mobile Applications Developed With Cross-Platform Frameworks, Computer Sciences and Networks, 2025, vol. 7, no. 1, pp. 284. DOI: 10.23939/csn2025.01.284.</li>
+     <li>Zimmermann M., Staicu C.-A., Tenny C., Pradel M. Small World with High Risks: A Study of Security Threats in the npm Ecosystem, Proceedings of the USENIX Security Symposium, 2019, pp. 995—1010.</li>
+     <li>Ryndyuk V. A. Data Encryption and Security in Cross-Platform Applications, Current Issues in Society, Science, and Education: Proceedings of the International Scientific and Practical Conference, Moscow, October 31 — November 2, 2024. Moscow, Social-Cultural Initiative, 2024, pp. 176—181 (in Russian).</li>
+     <li>Frantsev A. R. Analysis of vulnerabilities in mobile applications written in Dart, Donetsk Readings 2024: Education, Science, Innovation, Culture, and Modern Challenges: Proceedings of the IX International Scientific Conference, Donetsk, October 15—17, 2024. Donetsk, Donetsk National University, 2024, pp. 91—94 (in Russian).</li>
+     <li>Ohm M., Plate H., Sykosch A., Meier M. Backstabber's Knife Collection: A Review of Open Source Software Supply Chain Attacks, Detection of Intrusions and Malware, and Vulnerability As­sessment (DIMVA 2020). Lecture Notes in Computer Science, 2020, vol. 12223, pp. 23—43. DOI: 10.1007/978-3-030-52683-2_2.</li>
+     <li>Chechulin A. A., Kotenko I. V. Construction of attack graphs for security event analysis, Bezopasnost' informacionnyh tekhnologij, 2014, vol. 21, no. 3. pp. 5—10 (in Russian).</li>
+     <li>Duan R., Alrawi O., Kasturi R. P. et al. Towards Measuring Supply Chain Attacks on Package Managers for Interpreted Languages, Proceedings of the Network and Distributed System Security Symposium (NDSS), 2021, pp. 1—18. DOI: 10.14722/ndss.2021.23055.</li>
+     <li>Kulikov S. S., Belonozhkin V. I., Yuyukin N. A. Analysis of information security threats associated with supply chain attacks, Information and Security, 2022, vol. 25, no. 1, pp. 135—140. DOI: 10.36622/VSTU.2022.25.1.011 (in Russian).</li>
+     <li>Ladisa P., Plate H., Martinez M., Barais O. SoK: Taxonomy of Attacks on Open-Source Software Supply Chains, 2023 IEEE Symposium on Security and Privacy (SP), 2023, рр. 1509—1526. DOI: 10.1109/SP46215.2023.10179304.</li>
+     <li>Sorokoumov V. S. Development of a methodology for conducting an IT review to assess the internal control system, Auditor, 2025, vol. 11, no. 11, pp. 29—36 (in Russian).</li>
+     <li>Kireeva Yu. V., Morozov I. V. Analysis of typical software supply chain attack scenarios, Vestnik nauki, 2025, vol. 4, no. 4 (85), pp. 1—10 (in Russian).</li>
+ - doi: 17.673-684
+   udk: '004.031.42'
+   edn: IYXBEA
+   item_authors: Boyarshinov G. S.
+   item_name: Unified Data Processing into the Interactive Spherical Visualization Class System
+   item_authors_address: |
+     <b>G. S. Boyarshinov</b>, Researcher, g.boyarshinov@gcras.ru,
+     Geophysical Center of RAS, Moscow, 119296, Russian Federation
+   item_corr_author: 'Grigory S. Boyarshinov, Researcher, Geophysical Center of RAS, Moscow, 119296, Russian Federation, E-mail: g.boyarshinov@gcras.ru'
+   item_rec_on: February 13, 2026
+   item_acc_on: June 10, 2026
+   item_annot: |
+     <p>The research focuses on a class of specialized data processing systems for isomorphic mapping on a spherical surface. The commonality and multiplicity of its implementations both in and outside geocontext create preconditions for the development of cross-system approaches. As a result, a system of unifying data processing is designed on various levels: conceptual scheme of process and its classification, structural model, architecture, algorithm and software tooling. The designed system ensures the uniform operation of various hardware-software device type configurations with a spherical projection screen and LED display, as well as classic web browser clients.</p>
+   item_keywords: spatial data processing systems, 3D visualization, interactive spherical visualization, spherical screen / display / hologram, virtual globe
+   item_pages: 673—684
+   item_comment: 'This work was carried out in the framework of budgetary funding of the Geophysical Center of RAS, adopted by the Ministry of Science and Higher Education of the Russian Federation.'
+   item_citation: 'Boyarshinov G. S. Unified Data Processing into the Interactive Spherical Visualization Class System, Programmnaya Ingeneria, 2026, vol. 17, no. 12, pp. 673—684. DOI: 10.17587/prin.17.673-684. (in Russian).'
+   item_references: |
+     <li>Liu Z., Foresman T., van Genderen J., Wang L. Under­standing Digital Earth, Manual of Digital Earth. Singapore, Springer, 2020, pp. 1—21. DOI: 10.1007/978-981-32-9915-3_1.</li>
+     <li>Aurambout J.-P., Pettit C., Lewis H. Virtual Globes: the Next GIS? Landscape Analysis and Visualisation: Spatial Models for Natural Resource Management and Planning, Berlin, Heidelberg, Springer, 2008, pp. 509—532. DOI: 10.1007/978-3-540-69168-6_25.</li>
+     <li>Riedl A. State-of-the-art of Tactile Hyperglobes, True-3D in Cartography: Autostereoscopic and Solid Visualization of Geodata. Berlin, Heidelberg, Springer, 2012, pp. 215—226. DOI: 10.1007/978-3-642-12272-9_14.</li>
+     <li>Boyarshinov G. S., Zakharova A. A. Interactive visualization systems based on hyperglobes, Geocontext, 2022, vol. 10, iss. 1, pp. 65—76 (in Russian).</li>
+     <li>Vega K., Beard P., Gniady T. et al. Visualization on Spherical Displays: Challenges and Opportunities, Proc. IEEE VIS 2014 Arts Program, VISAP'14: Art + Interpretation, Paris, France, 2014, pp. 108—116.</li>
+     <li>Perry S., Yin M. S., Gray K., Kobourov S. G. Drawing Graphs on the Sphere, Proc. of the 2020 International Conference on Advanced Visual Interfaces (AVI'20). Association for Computing Machinery. Salerno, Italy, 2020, pp. 1—9. DOI: 10.1145/3399715.3399915.</li>
+     <li>Ibrahim B., Kiryati N. DetectingCocircular Subsets of a Spherical Set of Points, Journal of Imaging, 2022, vol. 8, no. 7, article 184. DOI: 10.3390/jimaging8070184.</li>
+     <li>Guha A., Feibush E. Layout and Display of Network Graphs on a Sphere, Computer Graphics International Conference, CGI 2022, Virtual Event, September 12—16, 2022, pp. 67—78. DOI: 10.1007/978-3-031-23473-6_6.</li>
+     <li>Williamson J. R., Williamson J., Kostakos V. et al. Mobile Phone Usage Cycles: A Torus Topology for Spherical Visualisation, Proc. of the 2016 CHI Conference on Human Factors in Computing Systems, San Jose, CA, USA, 2016, pp. 2751—2757. DOI: 10.1145/2851581.2892402.</li>
+     <li>Cohen T. S., Weiler M., Kicanaoglu B., Welling M. Gauge Equivariant Convolutional Networks and the Icosahedral CNN, ArXiv, 2019, arXiv:1902.04615. DOI: 10.48550/arXiv.1902.04615.</li>
+     <li>Goswami K., Veereshi G. A., Schmelcher P., Mukherjee R. Solving The Travelling Salesman Problem Using A Single Qubit, ArXiv, 2024, arXiv:2407.17207. DOI: 10.48550/arXiv.2407.17207.</li>
+     <li>Hagemann G., Zhou Q., Stavness I. et al. Here's looking at you: A Spherical FTVR Display for Realistic Eye-Contact, Proc. of the 2018 ACM International Conference on Interactive Surfaces and Spaces (ISS '18), Association for Computing Machinery, Tokyo, Japan, 2018, pp. 357—362. DOI: 10.1145/3279778.3281456.</li>
+     <li>Crespel T., Reuter P., Granier X. 43-4: A low-cost multi-touch spherical display: hardware and software design, SID's Digest of Technical Papers, 2017, vol. 48, no. 1, pp. 619—622. DOI: 10.1002/sdtp.11716.</li>
+     <li>Robinson A., Sale R. Morrison J. Elements of Cartography, Wiley & Sons. New York, Chichester, Brisbane, Toronto, 1978, 448 p.</li>
+     <li>Edsall R., Andrienko G., Andrienko N., Buttenfield B. Interactive maps for exploring spatial data, Manual of geographic information systems, Bethesda, American Society for Photogrammetry and Remote Sensing, 2009, pp. 837—858.</li>
+     <li>Presnyakov S., Boyarshinov G., Odintsova A., Rybkina A. Spherical Visualization Database Prototype for Education and Scientific Research: Designing and Managing, CEUR Workshop Proceedings: GraphiCon 2020 — Proceedings of the 30th International Conference on Computer Graphics and Machine Vision, 2020, vol. 2744, pp. paper12-1—paper12-15. DOI: 10.51130/graphicon-2020-2-3-12.</li>
+     <li>Kurako E. A., Asratian R. E., Orlov V. L. Service Browser in Linux Environment, Programmnaya Ingeneria, 2024, vol. 15, no. 5, pp. 219—228. DOI: 10.17587/prin.15.219-228 (in Russian).</li>
+ - doi: 17.685-699
+   udk: '004.85:551.465.8'
+   edn: FHGNCK
+   item_authors: Yukina N. I., Popov S. E., Schastlivtsev E. L.
+   item_name: AI Assistant for Hydrochemical Data Analysis based on RAG Architecture
+   item_authors_address: |
+     <b>N. I. Yukina</b>, Senior Researcher, yukina@ict.sbras.ru,
+     <b>S. E. Popov</b>, Senior Researcher, ogidog@yandex.ru,
+     <b>E. L. Schastlivtsev</b>, Leading Researcher, schastlivtsev@ict.sbras.ru,
+     Federal Research Center for Information and Computational Technologies, Novosibirsk, 630090, Russian Federation
+   item_corr_author: 'Semion E. Popov, Senior Researcher, Federal Research Center for Information and Computational Technologies, Novosibirsk, 630090, Russian Federation, E-mail: ogidog@yandex.ru'
+   item_rec_on: April 04, 2026
+   item_acc_on: June 10, 2026
+   item_annot: |
+     <p>This paper presents an intelligent software tool designed for the efficient processing and analysis of long-term time series of hydrochemical observations of river water. The methodological foundation is based on the Retrieval-Augmented Generation (RAG) architecture, which combines the precision of vector search with the generative capabilities of large language models. An approach is developed for normalizing and vectorizing tabular hydrochemical data using embeddings and a vector index based on ChromaDB. To enhance response relevance, document filtering by metadata (observation year, water body, type of control site) is implemented. The system was tested on ten query scenarios, including the identification of temporal trends, comparison of indicators across different control sites, and diagnosis of exceedances of maximum permissible concentrations (MPCs) of pollutants using data from the river network of Kemerovo Oblast (2012—2024). The test results confirmed high accuracy and speed in generating well-founded analytical conclusions. The proposed approach demonstrates potential for implementation into environmental monitoring practice as an effective tool for semantic analysis and intelligent decision support.</p>
+   item_keywords: hydrochemical analysis of river water quality, RAG, vector database, ChromaDB, LangChain, large language models, pollution index, environmental monitoring, intelligent systems
+   item_pages: 685—699
+   item_comment: 'The research was carried out within the state assignment of Ministry of Science and Higher Education of the Russian Federation for Federal Research Center for Information and Computational Technologies.'
+   item_citation: 'Yukina N. I., Popov S. E., Schastlivtsev E. L. AI Assistant for Hydrochemical Data Analysis based on RAG Architecture, Programmnaya Ingeneria, 2026, vol. 17, no. 12, pp. 685—699. DOI: 10.17587/prin.17.685-699 (in Russian).'
+   item_references: |
+     <li>Mounce S., Mounce R., Boxall J. AI-Augmented Wa­ter Quality Event Response: The Role of Generative Models for Decision Support, Water, 2025, vol. 17, no. 22, article 3260. DOI: 10.3390/w17223260.</li>
+     <li>Samper-Pilar J., Samper-Calvete J., Mon A. et al. Machine Learning Analysis of Hydrological and Hydrochemical Data from the Abelar Pilot Basin, Hydrology, 2025, vol. 12, no. 3, article 49. DOI: 10.3390/hydrology12030049.</li>
+     <li>Malashin I., Nelyub V., Borodulin A. et al. Assessment of Water Hydrochemical Parameters Using Machine Learning Tools, Sustainability, 2025, vol. 17, no. 2, article 497. DOI: 10.3390/su17020497.</li>
+     <li>Pastukhov M., Poletaeva V., Hommatlyyev G., Hydrochemical Characteristics and Water Quality Assessment of Irkutsk Reservoir (Baikal Region, Russia), Water, 2023, vol. 15, no. 23, article 4142. DOI: 10.3390/w15234142.</li>
+     <li>Tunakova Y., Novikova S., Valiev V. et al. The Use of Neural Network Modeling Methods to Determine Regional Threshold Values of Hydrochemical Indicators in the Environmental Monitoring System of Waterbodies, Sensors, 2023, vol. 23, no. 13, article 6160. DOI: 10.3390/s23136160.</li>
+     <li>Arzhangi A., Partani S., Water quality index prediction via a robust machine learning model using oxygen-related indices for river water quality monitoring, Scientific Reports, 2026, vol. 16, article 36156. DOI: 10.1038/s41598-026-36156-3.</li>
+     <li>Xie Z., Liu W., Chen Si et al. Machine learning approaches to identify hydrochemical processes and predict drinking water quality for groundwater environment in a metropolis, Journal of Hydrology: Regional Studies, 2025, vol. 58, article 102227. DOI: 10.1016/j.ejrh.2025.102227.</li>
+     <li>Zhu Q., Yu X., Zhao L., Xu L. A Hybrid Deep Learning Model for Water Quality Prediction, IEEE Access, 2025, vol. 13, pp. 106406—106415. DOI: 10.1109/ACCESS.2025.3580741.</li>
+     <li>Chen J., Wei X., Liu Y. et al. Deep Learning for Water Quality Prediction — A Case Study of the Huangyang Reservoir, Applied Sciences, 2024, vol. 14, no. 19, article 8755, DOI: 10.3390/app14198755.</li>
+     <li>Castro A., Pinto J., Reino L. et al. Large language models overcome the challenges of unstructured text data in ecology, Ecological Informatics, 2024, vol. 82, article 102742, DOI: 10.1016/j.ecoinf.2024.102742.</li>
+     <li>Duca A. L., Duca R. L. Towards AI-Based Data Analytics for Environmental Monitoring, CEUR Workshop Proceedings, 2024, vol. 3928, pp. 175—189.</li>
+     <li>Poudel P., Boyuan G., Sanchez N. et al. A Scalable Frame­work for Heterogeneous Environmental Data Management Using Smart Data Pipeline, PEARC '25: Practice and Experience in Ad­vanced Research Computing 2025: The Power of Collaboration, 2025, article 6. DOI: 10.1145/3708035.3736017.</li>
+     <li>Advances and New Trends in Environmental Informatics 2023. Sustainable Digital Society / Eds V. Wohlgemuth, D. Kranzlm@ller, M. Hob. Cham, Springer, 2024, 277 p. DOI: 10.1007/978-3-031­46902-2.</li>
+     <li>Shiryaeva M. A., Naumenko N. O., Karpenko N. P. Ap­plication of Innovative Technologies for Hydrological Monitoring for the Purpose of Forecasting Water Quality of a Water Body, Meditsina truda i ekologiya cheloveka, 2024, no. 2, pp. 175—190. DOI: 10.24412/2411-3794-2024-10212 (in Russian).</li>
+     <li>Chalov S. R., Morejdo V. M., Denisova I. S., Soloni-kov I. S. High-Frequency Monitoring and Machine Learning Models for Assessing Synoptic Variability of Suspended Sediment Runoff of a Small Urban River, Gidrosfera. Opasnye protsessy i yavleniya, 2023, vol. 5, no. 1, pp. 59—74. DOI: 10.34753/hs.2023.5.1.59 (in Russian).</li>
+     <li>Kondratyev V. Yu., Sergienko I. E. Development of Information Technologies in Water Resources Monitoring in Open Water Bodies, Vestnik Akademii znanii, 2024, no. 6, pp. 441—443 (in Russian).</li>
+     <li>Evgrafov A. V., Moskvichev D. A., Klimakhina M. V. Development of a Program for Analysis, Assessment and Forecasting of Water Body Eutrophication in the Python Programming Language, Prirodoobustroistvo, 2025, no. 3, pp. 77—83. DOI: 10.26897/1997­6011-2025-3-77-84 (in Russian).</li>
+     <li>Kharina G., Alyoshina L., Anakhov S., Inzhevatova O. Monitoring drinking water quality in the Sverdlovsk region of Russia, Water and Ecology, 2020, vol. 25, no. 1, pp. 63—73. DOI: 10.23968/2305-3488.2020.25.1.63-73 (in Russian).</li>
+     <li>Lewis P., Perez E., Piktus A., Petroni F. Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks, Advances in Neural Information Processing Systems (NeurIPS), 2020, vol. 33, pp. 9459—9474. DOI: 10.48550/arXiv.2005.11401.</li>
+     <li>Klesel M., Wittmann H. Retrieval-Augmented Generation (RAG), Business & Information Systems Engineering, 2025, vol. 67, no. 4, pp. 551—561. DOI: 10.1007/s12599-025-00945-3.</li>
+     <li>Xu B., Wu G., Li Z. et al. Towards domain-adapted large language models for water and wastewater management: Methods, datasets and benchmarking, npj Clean Water, 2025, vol. 8, no. 1, article 82. DOI: 10.1038/s41545-025-00509-8.</li>
+     <li>Li H., Comesana A., Weyandt C., Hong T. A RAG data pipeline transforming heterogeneous data into AI-ready format for autonomous building performance discovery, Advances in Applied Energy, 2026, vol. 21, article 100261. DOI: 10.1016/j.adapen.2025.100261.</li>
+ - doi: 17.700-709
+   udk: '004.5'
+   edn: VZZTNS
+   item_authors: Chitalov D. I.
+   item_name: 'Software Module for the iceFoam Solver of the OpenFOAM Platform: Development and Testing'
+   item_authors_address: |
+     <b>D. I. Chitalov</b>, Junior Researcher, cdi9@yandex.ru,
+     South Urals Federal ResearchCentre of Mineralogy and Geoecology of the UB RAS, Chelyabinsk region, Miass, Ilmen reserve, 456317, Russian Federation
+   item_corr_author: 'Dmitry I. Chitalov, Junior Researcher, South Urals Federal Research Centre of Mineralogy and Geoecology of the UB RAS, Chelyabinsk region, Miass, Ilmen reserve, 456317, Russian Federation, E-mail: cdi9@yandex.ru'
+   item_rec_on: May 28, 2026
+   item_acc_on: July 21, 2026
+   item_annot: |
+     <p>A software module extending the OpenFOAM graphical shell for the iceFoam solver is presented. The solver is designed for modeling ice accretion on solid surfaces exposed to gas-droplet two-phase flows, which is relevant for aviation safety, power engineering, and maritime applications. The structure of the iceFoam case directory is described, the key parameters requiring adjustment are identified, and it is shown how the module automates their specification through a user-friendly graphical interface. The technology stack includes Python 3.10, PyQt5 for GUI development, SQLite for storing parameter profiles, and Bash scripts for launching OpenFOAM utilities. The module architecture follows a component-based principle, separating data processing logic from visual representation, which simplifies testing and maintenance. The main implementation components are file generation from templates, parameter validation, and execution management. The module's effectiveness is demonstrated on the NACA 0012 airfoil icing test case: the case setup time is reduced from 25 to 7 minutes, and typical manual configuration errors are eliminated. The generated files are validated against reference data from the original iceFoam publication, showing a deviation of less than 5 % in ice thickness. The results confirm the practical value of the module for engineering and research tasks. Future work includes extending the module for dynamic mesh versions of the solver (iceDyMFoam2, iceDyMFoam3) and integrating optimization capabilities based on machine learning libraries such as Scikit-learn.</p>
+   item_keywords: numerical simulation, graphical user interface, OpenFOAM, Python, open source software, iceFoam, PyQt
+   item_pages: 700—709
+   item_citation: 'Chitalov D. I. Software Module for the iceFoam Solver of the OpenFOAM Platform: Development and Testing, Programmnaya Ingeneria, 2026, vol. 17, no. 12, pp. 700—709. DOI: 10.17587/prin.700-709 (in Russian).'
+   item_references: |
+     <li>Kiryushina M. A. Numerical experiment in the problem of propagation of small disturbances in a round pipe, Moscow, Preprints of the Keldysh Institute of Applied Mathematics, 2024, 22 p. DOI: 10.20948/prepr-2024-48 (in Russian).</li>
+     <li>Degtyar V. G., Pegov V. I., Merkulov E. S. Numerical modeling of the evolution of the cavity boundary during torpedo launch, Vestnik YuUrGU. Ser.: Matematicheskoe modelirovanie I programmirovanie, 2013, vol. 6, no. 1, pp. 5—12 (in Russian).</li>
+     <li>Lukin V. N., Dzyubenko A. L., Chechikov Yu. B. Approaches to User Interface Development, Programmirovanie, 2020, no. 5, pp. 16—24. DOI: 10.31857/S0132347420050052 (in Russian).</li>
+     <li>Chentsov P. A. On one approach to constructing console application interfaces: TextControlPages technology, Programmnaya Ingeneria, 2016, vol. 7, no. 12, pp. 539—546. DOI: 10.17587/prin.7.539-546 (in Russian).</li>
+     <li>Epikhin A. S., Korchagova V. N., Yarikova S. P., Elistratov S. A. Graphical User Interface for Setting Parameters and Managing Calculations in OpenFOAM. Certificate of State Registration of Computer Program No. 2024680965, September 3, 2024 (in Russian).</li>
+     <li>Chitalov D. I. Development of a Module for Controlling the Simulation of a System with Two Compressible Liquid Phases and One Dispersed Phase Based on the OpenFOAM Platform, Prikladnaya informatika, 2024, vol. 19, no. 2 (110), pp. 106—117. DOI: 10.37791/2687-0649-2024-19-2-106-117 (in Russian).</li>
+     <li>Chitalov D. I. Development of a module for the compressibleinterfoam solver of the openfoam package, Programmnaya Ingeneria, 2025, vol. 16, no. 3, pp. 156—164. DOI: 10.17587/prin.16.156-164 (in Russian).</li>
+     <li>Koshelev K. B., Melnikova V. G., Strizhak S. V. Development of the iceFoam Solver for Modeling the Icing Process, Trudy ISP RAN, 2020, vol. 32, no. 4, pp. 217—234. DOI: 10.15514/IS-PRAS-2020-32(4)-16 (in Russian).</li>
+     <li>Palmov S. V., Poskivatkina A. A. Comparison of tkInter, PyQt, wxPython Libraries, Evrazijskoe Nauchnoe Ob'edinenie, 2020, no. 11-2 (69), pp. 122—126. DOI: 10.5281/zenodo.4313362 (in Russian).</li>
+     <li>Nuriev A. N., Zaitseva O. N., Zhuchkova O. S. Modeling of Hydrodynamic Processes in the OpenFOAM Software Package. Gen­eration of Computational Meshes Using the cfMesh Library. Textbook, Kazan, Kazan University Press, 2022, 72 p. (in Russian).</li>
+ - link: '12_2026_6'
+   edn: ZXYPYF
+   item_name: Index of Articles Published in the Journal "Software Engineering" in 2026
+   item_pages: 710—712
